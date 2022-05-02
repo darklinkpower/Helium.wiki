@@ -12,3 +12,6 @@ Credits of library and platform banners used in the theme, in no particular orde
 - Jib
 - NatParable
 - darklinkpower
+- LaunchBox
+- tiagops
+- Demouser
